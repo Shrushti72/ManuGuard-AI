@@ -1,0 +1,86 @@
+[
+  {
+    "name": "udi",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "Unique observation identifier"
+  },
+  {
+    "name": "product_id",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Product identifier"
+  },
+  {
+    "name": "product_type",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Product type L, M or H"
+  },
+  {
+    "name": "air_temperature_k",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": "Air temperature in kelvin"
+  },
+  {
+    "name": "process_temperature_k",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": "Process temperature in kelvin"
+  },
+  {
+    "name": "rotational_speed_rpm",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "Rotational speed in revolutions per minute"
+  },
+  {
+    "name": "torque_nm",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": "Torque in newton metres"
+  },
+  {
+    "name": "tool_wear_min",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "Tool wear in minutes"
+  },
+  {
+    "name": "machine_failure",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "Target: 1 for failure, 0 otherwise"
+  },
+  {
+    "name": "twf",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "Tool wear failure flag"
+  },
+  {
+    "name": "hdf",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "Heat dissipation failure flag"
+  },
+  {
+    "name": "pwf",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "Power failure flag"
+  },
+  {
+    "name": "osf",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "Overstrain failure flag"
+  },
+  {
+    "name": "rnf",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "Random failure flag"
+  }
+]
