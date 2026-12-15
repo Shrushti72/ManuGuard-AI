@@ -6,7 +6,8 @@ ManuGuard AI uses temperature, rotational speed, torque and tool wear to flag ma
 
 [Explore the notebook](notebooks/ManuGuard_AI.ipynb) · [Follow the implementation guide](IMPLEMENTATION_GUIDE.md) · [Review the SQL](sql/) · [Run the tests](tests/README.md)
 
-<img width="2172" height="724" alt="Six-Stage Predictive Maintenance Pipeline" src="https://github.com/user-attachments/assets/64e59461-ca3b-45a4-8108-55a2eae68744" />
+<img width="3000" height="1380" alt="ManuGuard_AI_Workflow" src="https://github.com/user-attachments/assets/c391bd54-4168-41ee-9998-6eb2c0c43173" />
+
 
 
 **Dashboard status** — The interactive notebook preview supports product and risk filters, KPI cards and an observation registry. The Data Studio publishing attempt returned an error. The final stage above shows the intended destination.
