@@ -4,7 +4,7 @@
 
 ManuGuard AI uses temperature, rotational speed, torque and tool wear to flag manufacturing observations for inspection. It gives a maintenance reviewer two ways to investigate a flag. Which readings influenced the model’s prediction? How often did failures occur under similar operating conditions?
 
-[Explore the notebook](notebooks/ManuGuard_AI.ipynb) · [Follow the implementation guide](docs/IMPLEMENTATION_GUIDE.md) · [Review the SQL](sql/) · [Run the tests](tests/README.md)
+[Explore the notebook](notebooks/ManuGuard_AI.ipynb) · [Follow the implementation guide](IMPLEMENTATION_GUIDE.md) · [Review the SQL](sql/) · [Run the tests](tests/README.md)
 
 <img width="2172" height="724" alt="Six-Stage Predictive Maintenance Pipeline" src="https://github.com/user-attachments/assets/64e59461-ca3b-45a4-8108-55a2eae68744" />
 
@@ -100,7 +100,7 @@ bash infra/02_load_bigquery_dataset.sh
 
 Open [ManuGuard_AI.ipynb](notebooks/ManuGuard_AI.ipynb) in BigQuery Studio. Connect a compatible runtime, check the project ID and location in the notebook cells, and review the [Gemini instructions](config/custom_instructions.md). The shell configuration does not rewrite notebook cells.
 
-Follow the [implementation guide](docs/IMPLEMENTATION_GUIDE.md) for the notebook sequence. The [SQL scripts](sql/) provide a separate route for selected steps. Replace `{{PROJECT_ID}}` and `{{BQ_DATASET}}` before running those scripts. Review any `CREATE OR REPLACE` statements first. Run the notebook’s PySpark stage before SQL 07 so both segment tables exist.
+Follow the [implementation guide](IMPLEMENTATION_GUIDE.md) for the notebook sequence. The [SQL scripts](sql/) provide a separate route for selected steps. Replace `{{PROJECT_ID}}` and `{{BQ_DATASET}}` before running those scripts. Review any `CREATE OR REPLACE` statements first. Run the notebook’s PySpark stage before SQL 07 so both segment tables exist.
 
 ### 4. Verify the outputs
 
